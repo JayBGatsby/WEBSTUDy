@@ -1,0 +1,1 @@
+export const FONTS = ['Inter', 'Playfair Display', 'Fraunces', 'Poppins', 'Oswald', 'Bebas Neue', 'Nunito', 'DM Sans', 'Space Grotesk', 'Cormorant Garamond', 'Archivo Black', 'Quicksand', 'Libre Franklin', 'Lora']

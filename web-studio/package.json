@@ -1,0 +1,42 @@
+{
+  "name": "web-studio",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/archivo-black": "^6.0.0",
+    "@fontsource/bebas-neue": "^6.0.0",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/dm-sans": "^6.0.1",
+    "@fontsource/fraunces": "^6.0.2",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/libre-franklin": "^6.0.1",
+    "@fontsource/lora": "^6.0.1",
+    "@fontsource/nunito": "^6.0.1",
+    "@fontsource/oswald": "^6.0.1",
+    "@fontsource/playfair-display": "^6.0.1",
+    "@fontsource/poppins": "^6.0.0",
+    "@fontsource/quicksand": "^6.0.1",
+    "@fontsource/space-grotesk": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "type": "module"
+}
